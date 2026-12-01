@@ -191,6 +191,7 @@
 <outline text="skyfall.dev" title="skyfall.dev" htmlUrl="https://skyfall.dev" type="rss" xmlUrl="https://skyfall.dev/rss.xml" />
 <outline text="dwarkesh.com" title="dwarkesh.com" htmlUrl="https://dwarkesh.com" type="rss" xmlUrl="https://www.dwarkeshpatel.com/feed" />
 <outline type="rss" title="Articles | InfoStealers" text="Articles | InfoStealers" htmlUrl="https://www.infostealers.com/learn-info-stealers/" xmlUrl="https://www.infostealers.com/learn-info-stealers/feed" />
+<outline type="rss" title="Dark Radar Threat Reports" text="Dark Radar Threat Reports" htmlUrl="https://darkradar.com/reports" xmlUrl="https://darkradar.com/feed/reports.xml" />
 <outline type="rss" title="PromptLayer" text="PromptLayer" htmlUrl="https://blog.promptlayer.com/" xmlUrl="https://blog.promptlayer.com/rss/" />
 <outline type="rss" title="Emergent Minds | paddo.dev" text="Emergent Minds | paddo.dev" htmlUrl="https://paddo.dev/" xmlUrl="https://paddo.dev/rss.xml" />
 <outline type="rss" title="Engineering" text="Engineering" htmlUrl="https://www.anthropic.com/engineering/" xmlUrl="https://rss.app/feeds/E5pQ7SXRZQVEiFuh.xml" />
