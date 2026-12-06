@@ -52,6 +52,7 @@
 <outline title="世事难料，保持低调" type="rss" htmlUrl="https://blog.csdn.net/ariesjzj" xmlUrl="http://blog.csdn.net/ariesjzj/rss/list" text="世事难料，保持低调" />
 </outline>
 <outline title="Misc" text="Misc">
+<outline htmlUrl="https://cybersecurity.acidripp.com/en/news/" xmlUrl="https://cybersecurity.acidripp.com/en/news/feed.xml" type="rss" text="acidripp.com cybersecurity news" title="acidripp.com cybersecurity news" />
 <outline type="rss" title="Der Flounder" text="Der Flounder" htmlUrl="https://derflounder.wordpress.com" xmlUrl="https://derflounder.wordpress.com/feed/" />
 <outline text="安全客-漏洞cve报告" xmlUrl="https://rsshub.app/aqk/vul" htmlUrl="https://www.anquanke.com/vul" title="安全客-漏洞cve报告" type="rss" />
 <outline title="安全客-有思想的安全新媒体" htmlUrl="https://www.anquanke.com" xmlUrl="https://api.anquanke.com/data/v1/rss" text="安全客-有思想的安全新媒体" type="rss" />
