@@ -560,7 +560,6 @@
 <outline text="Pwn" title="Pwn">
 <outline text="gynvael.coldwind//vx.log (en)" type="rss" xmlUrl="http://feeds.feedburner.com/GynvaelColdwindEN" htmlUrl="https://gynvael.coldwind.pl/" title="gynvael.coldwind//vx.log (en)" />
 <outline htmlUrl="http://whereisk0shl.top/" xmlUrl="https://whereisk0shl.top/feed" title="WHEREISK0SHL" text="WHEREISK0SHL" type="rss" />
-<outline title="氷 菓" htmlUrl="https://dangokyo.me" xmlUrl="https://dangokyo.me/feed/" text="氷 菓" type="rss" />
 <outline type="rss" title="MWR Labs Tools" xmlUrl="https://feed43.com/6050116603104281.xml" htmlUrl="https://labs.mwrinfosecurity.com/tools/" text="MWR Labs Tools" />
 <outline xmlUrl="http://gdtr.wordpress.com/feed/" title="GDTR" text="GDTR" htmlUrl="https://gdtr.wordpress.com" type="rss" />
 <outline title="CODE WHITE | Blog" htmlUrl="https://codewhitesec.blogspot.com/" text="CODE WHITE | Blog" type="rss" xmlUrl="https://codewhitesec.blogspot.com/feeds/posts/default" />
@@ -1057,7 +1056,6 @@
 <outline text="知道创宇" htmlUrl="https://blog.knownsec.com" title="知道创宇" xmlUrl="http://blog.knownsec.com/feed/" type="rss" />
 <outline type="rss" xmlUrl="https://www.exploit-db.com/rss.xml" htmlUrl="https://www.exploit-db.com" text="Exploit-DB.com RSS Feed" title="Exploit-DB.com RSS Feed" />
 <outline xmlUrl="https://rsshub.app/nosec/threaten" type="rss" title="NOSEC 安全讯息平台 - 威胁情报" text="NOSEC 安全讯息平台 - 威胁情报" htmlUrl="https://nosec.org/home/index/threaten.html" />
-<outline htmlUrl="http://blog.surajdisoja.me/" type="rss" title="Home" xmlUrl="https://ninetyn1ne.github.io/feed.xml" text="Home" />
 <outline type="rss" xmlUrl="http://devco.re/rss" title="DEVCORE 戴夫寇爾" htmlUrl="https://devco.re" text="DEVCORE 戴夫寇爾" />
 <outline type="rss" title="Symbo1" htmlUrl="https://www.symbo1.com" text="Symbo1" xmlUrl="https://www.symbo1.com/feed.xml" />
 <outline text="pirogue" type="rss" title="pirogue" xmlUrl="http://pirogue.org/atom.xml" htmlUrl="/atom.xml" />
