@@ -449,6 +449,7 @@
       <outline text="Seebug漏洞社区" title="Seebug漏洞社区" type="rss" xmlUrl="https://www.seebug.org/rss/new" htmlUrl="https://www.seebug.org/rss/new" />
       <outline title="ThreatCluster" text="ThreatCluster" type="rss" xmlUrl="https://threatcluster.io/feed.xml" htmlUrl="https://threatcluster.io" />
       <outline title="ThreatCluster Ransomware" text="ThreatCluster Ransomware" type="rss" xmlUrl="https://threatcluster.io/dark-web/feed.xml" htmlUrl="https://threatcluster.io/dark-web" />
+      <outline title="Zero Hunt Research" text="Zero Hunt Research" type="rss" xmlUrl="https://zerohunt.ai/feed.xml" htmlUrl="https://zerohunt.ai/blog/" />
     </outline>
 <outline text="MobileSecurity" title="MobileSecurity">
 <outline type="rss" text="SpyLogic.net" xmlUrl="http://feeds.feedburner.com/spylogic" htmlUrl="https://www.spylogic.net" title="SpyLogic.net" />
