@@ -342,6 +342,7 @@
       <outline title="ThreatCluster" text="ThreatCluster" type="rss" xmlUrl="https://threatcluster.io/feed.xml" htmlUrl="https://threatcluster.io" />
       <outline title="ThreatCluster Ransomware" text="ThreatCluster Ransomware" type="rss" xmlUrl="https://threatcluster.io/dark-web/feed.xml" htmlUrl="https://threatcluster.io/dark-web" />
       <outline title="Zero Hunt Research" text="Zero Hunt Research" type="rss" xmlUrl="https://zerohunt.ai/feed.xml" htmlUrl="https://zerohunt.ai/blog/" />
+      <outline title="Intezer Research" text="Intezer Research" type="rss" xmlUrl="https://research.intezer.com/blog/index.xml" htmlUrl="https://research.intezer.com/blog/" />
     </outline>
     <outline text="WebSecurity" title="WebSecurity">
       <outline xmlUrl="https://portswigger.net/research/rss" text="PortSwigger Research" type="rss" title="PortSwigger Research" htmlUrl="https://portswigger.net/research" />
