@@ -66,14 +66,12 @@
 <outline htmlUrl="https://www.microsoft.com/en-us/security/blog/" title="Microsoft Security Blog" text="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/security/blog/feed/" type="rss" />
 <outline xmlUrl="https://cxsecurity.com/wlb/rss/all/" title="CXSecurity: World Laboratory of Bugtraq 2" htmlUrl="https://cxsecurity.com/wlb/rss/all/" type="rss" text="CXSecurity: World Laboratory of Bugtraq 2" />
 <outline htmlUrl="https://www.rsa.com" title="RSA Blog" type="rss" xmlUrl="https://www.rsa.com/en-us/blog/rss.xml" text="RSA Blog" />
-<outline title="SecWiki News" text="SecWiki News" xmlUrl="https://www.sec-wiki.com/news/rss" type="rss" htmlUrl="http://www.sec-wiki.com/" />
 <outline text="Security Boulevard" type="rss" title="Security Boulevard" htmlUrl="https://securityboulevard.com/" xmlUrl="https://securityboulevard.com/feed/" />
 <outline htmlUrl="http://security.googleblog.com/" title="Google Online Security Blog" type="rss" xmlUrl="http://googleonlinesecurity.blogspot.com/feeds/posts/default" text="Google Online Security Blog" />
 <outline text="Tianyong Tang" title="Tianyong Tang" type="rss" htmlUrl="http://tang3w.com/" xmlUrl="http://tang3w.com/feed.xml" />
 <outline title="先知安全技术社区" xmlUrl="https://xz.aliyun.com/feed" htmlUrl="https://xz.aliyun.com/forum/" text="先知安全技术社区" type="rss" />
 <outline type="rss" htmlUrl="https://www.tenable.com/" title="Tenable Blog" text="Tenable Blog" xmlUrl="https://feeds.feedburner.com/tenable/qaXL" />
 <outline type="rss" htmlUrl="https://www.infosecmatter.com/" xmlUrl="https://www.infosecmatter.com/feed/" title="InfosecMatter" text="InfosecMatter" />
-<outline type="rss" xmlUrl="http://wiki.ioin.in/atom" text="Sec-News 安全文摘" htmlUrl="https://govuln.com/news/feed/" title="Sec-News 安全文摘" />
 <outline text="Sploitus.com Exploits RSS Feed" type="rss" htmlUrl="https://sploitus.com/rss" title="Sploitus.com Exploits RSS Feed" xmlUrl="https://sploitus.com/rss" />
 <outline text="LIFE likes a MATRIX" type="rss" xmlUrl="http://baronpan.blogspot.com/feeds/posts/default?alt=rss" title="LIFE likes a MATRIX" htmlUrl="http://baronpan.blogspot.com/" />
 <outline type="rss" text="公告列表-阿里云帮助中心" htmlUrl="https://help.aliyun.com/noticelist/9213612.html" title="公告列表-阿里云帮助中心" xmlUrl="https://rsshub.app/aliyun/notice/2" />
@@ -189,7 +187,6 @@
 <outline text="keygen.sh" title="keygen.sh" htmlUrl="https://keygen.sh" type="rss" xmlUrl="https://keygen.sh/blog/feed.xml" />
 <outline text="mjg59.dreamwidth.org" title="mjg59.dreamwidth.org" htmlUrl="https://mjg59.dreamwidth.org" type="rss" xmlUrl="https://mjg59.dreamwidth.org/data/rss" />
 <outline text="computer.rip" title="computer.rip" htmlUrl="https://computer.rip" type="rss" xmlUrl="https://computer.rip/rss.xml" />
-<outline text="skyfall.dev" title="skyfall.dev" htmlUrl="https://skyfall.dev" type="rss" xmlUrl="https://skyfall.dev/rss.xml" />
 <outline text="dwarkesh.com" title="dwarkesh.com" htmlUrl="https://dwarkesh.com" type="rss" xmlUrl="https://www.dwarkeshpatel.com/feed" />
 <outline type="rss" title="Articles | InfoStealers" text="Articles | InfoStealers" htmlUrl="https://www.infostealers.com/learn-info-stealers/" xmlUrl="https://www.infostealers.com/learn-info-stealers/feed" />
 <outline type="rss" title="Dark Radar Threat Reports" text="Dark Radar Threat Reports" htmlUrl="https://darkradar.com/reports" xmlUrl="https://darkradar.com/feed/reports.xml" />
@@ -452,6 +449,8 @@
       <outline title="ThreatCluster Ransomware" text="ThreatCluster Ransomware" type="rss" xmlUrl="https://threatcluster.io/dark-web/feed.xml" htmlUrl="https://threatcluster.io/dark-web" />
       <outline title="Zero Hunt Research" text="Zero Hunt Research" type="rss" xmlUrl="https://zerohunt.ai/feed.xml" htmlUrl="https://zerohunt.ai/blog/" />
       <outline title="Intezer Research" text="Intezer Research" type="rss" xmlUrl="https://research.intezer.com/blog/index.xml" htmlUrl="https://research.intezer.com/blog/" />
+    <outline type="rss" title="AI Snake Oil" text="AI Snake Oil" htmlUrl="https://aisnakeoil.substack.com/" xmlUrl="https://aisnakeoil.substack.com/feed" />
+      <outline type="rss" title="Chain Of Thought" text="Chain Of Thought" htmlUrl="https://vrungta.substack.com" xmlUrl="https://vrungta.substack.com/feed" />
     </outline>
 <outline text="MobileSecurity" title="MobileSecurity">
 <outline type="rss" text="SpyLogic.net" xmlUrl="http://feeds.feedburner.com/spylogic" htmlUrl="https://www.spylogic.net" title="SpyLogic.net" />
@@ -554,7 +553,6 @@
 <outline htmlUrl="http://mylifewithandroid.blogspot.com/" xmlUrl="http://mylifewithandroid.blogspot.com/feeds/posts/default" type="rss" title="My life with Android :-)" text="My life with Android :-)" />
 <outline htmlUrl="https://www.claudxiao.net" title="i, Claud" text="i, Claud" xmlUrl="http://blog.claudxiao.net/feed/" type="rss" />
 <outline type="rss" text="contagio mobile" title="contagio mobile" htmlUrl="http://contagiominidump.blogspot.com/" xmlUrl="http://contagiominidump.blogspot.com/feeds/posts/default" />
-<outline xmlUrl="http://hufeng825.github.io/atom.xml" type="rss" title="阿峰的技术窝窝" text="阿峰的技术窝窝" htmlUrl="http://hufeng825.github.com/atom.xml" />
 <outline title="博客园 - 有只茄子" type="rss" text="博客园 - 有只茄子" xmlUrl="http://cnblogs.com/qiezi/rss" htmlUrl="http://cnblogs.com" />
 <outline xmlUrl="http://cnblogs.com/coderzh/rss" text="博客园 - CoderZh" htmlUrl="http://cnblogs.com" title="博客园 - CoderZh" type="rss" />
 </outline>
@@ -652,7 +650,6 @@
 <outline xmlUrl="https://blog.dornea.nu/feed.xml" type="rss" htmlUrl="http://blog.dornea.nu" title="blog.dornea.nu" text="blog.dornea.nu" />
 <outline title="blog.ropchain.com – Security blog" type="rss" xmlUrl="https://blog.ropchain.com/feed/" text="blog.ropchain.com – Security blog" htmlUrl="https://blog.ropchain.com" />
 <outline title="太阳风的专栏" htmlUrl="https://blog.csdn.net/u012528173" xmlUrl="http://blog.csdn.net/u012528173/rss/list" type="rss" text="太阳风的专栏" />
-<outline text="p4nda's blog" htmlUrl="/atom.xml" type="rss" xmlUrl="http://p4nda.top/atom.xml" title="p4nda's blog" />
 <outline text="Ran Menscher's Blog" type="rss" htmlUrl="https://menschers.com" title="Ran Menscher's Blog" xmlUrl="https://menschers.com/feed/" />
 <outline type="rss" htmlUrl="http://siliconblade.blogspot.com/" text="What's in your silicon?" xmlUrl="http://www.blogger.com/feeds/4784284837399262626/posts/default" title="What's in your silicon?" />
 <outline text="Myne-us" title="Myne-us" type="rss" htmlUrl="http://www.myne-us.com/" xmlUrl="http://myne-us.blogspot.com/feeds/posts/default" />
@@ -714,7 +711,6 @@
 <outline title="Bitsadmin's blog - Mystery guest in your IT infrastructure" type="rss" htmlUrl="https://bitsadmin.github.io/" xmlUrl="https://blog.bitsadmin.com/feed.xml" text="Bitsadmin's blog - Mystery guest in your IT infrastructure" />
 <outline title="All Posts - Malicious Link - Blog by mubix - Rob Fuller" htmlUrl="https://malicious.link/posts/" xmlUrl="https://malicious.link/post/index.xml" type="rss" text="All Posts - Malicious Link - Blog by mubix - Rob Fuller" />
 <outline type="rss" xmlUrl="http://amolnaik4.blogspot.com/feeds/posts/default" text="Secure Belief" htmlUrl="http://amolnaik4.blogspot.com/" title="Secure Belief" />
-<outline title="Fox-IT International blog" type="rss" text="Fox-IT International blog" htmlUrl="https://blog.fox-it.com" xmlUrl="http://blog.fox-it.com/feed/" />
 <outline htmlUrl="https://christopherja.rocks/posts/" xmlUrl="https://christopherja.rocks/posts/index.xml" type="rss" text="Posts on Christopher Alonso" title="Posts on Christopher Alonso" />
 <outline type="rss" title="Publications | Outflank" text="Publications | Outflank" htmlUrl="https://www.outflank.nl/blog/" xmlUrl="https://outflank.nl/blog/feed/" />
 <outline text="Icewall's blog" type="rss" title="Icewall's blog" htmlUrl="http://www.icewall.pl" xmlUrl="http://www.icewall.pl/?feed=rss2" />
@@ -722,20 +718,17 @@
 <outline xmlUrl="https://kaimi.io/en/feed/" type="rss" title="Misc" text="Misc" htmlUrl="https://kaimi.io" />
 <outline xmlUrl="https://tyranidslair.blogspot.com/feeds/posts/default" text="Tyranid's Lair" htmlUrl="https://www.tiraniddo.dev/" type="rss" title="Tyranid's Lair" />
 <outline xmlUrl="http://reedcorner.net/feed/" text="The Safe Mac" title="The Safe Mac" type="rss" htmlUrl="https://www.thesafemac.com/" />
-<outline xmlUrl="http://payatu.com/feed/" text="Payatu" title="Payatu" type="rss" htmlUrl="https://payatu.com/" />
 <outline type="rss" title="Penetration Testing Lab" text="Penetration Testing Lab" xmlUrl="https://pentestlab.blog/feed/" htmlUrl="https://pentestlab.blog" />
 <outline xmlUrl="https://blog.blankshell.com/feed/" type="rss" htmlUrl="https://blog.blankshell.com" title="Woojay's Blog" text="Woojay's Blog" />
 <outline title="tssci-security" htmlUrl="http://www.tssci-security.com/" xmlUrl="http://www.tssci-security.com/feed.atom" type="rss" text="tssci-security" />
 <outline title="Brucetg's Blog" xmlUrl="https://brucetg.github.io/atom.xml" htmlUrl="/atom.xml" type="rss" text="Brucetg's Blog" />
 <outline title="pureqh » Feed (https://pureqh.top)" type="rss" htmlUrl="https://pureqh.top" xmlUrl="https://pureqh.top/?feed=rss2" text="pureqh » Feed (https://pureqh.top)" />
-<outline type="rss" title="Riccardo Ancarani - Red Team Adventures" text="Riccardo Ancarani - Red Team Adventures" xmlUrl="https://riccardoancarani.github.io/feed.xml" htmlUrl="https://riccardoancarani.github.io/" />
 <outline title="pentestmonkey" type="rss" text="pentestmonkey" htmlUrl="https://pentestmonkey.net" xmlUrl="http://feeds.feedburner.com/pentestmonkey" />
 <outline xmlUrl="https://www.hackingdream.net/feeds/posts/default?alt=rss" title="Hacking Dream" type="rss" text="Hacking Dream" htmlUrl="https://www.hackingdream.net/" />
 <outline title="Forcepoint" text="Forcepoint" type="rss" htmlUrl="https://www.forcepoint.com/rss.xml" xmlUrl="https://blogs.forcepoint.com/rss.xml" />
 <outline type="rss" text="enigma0x3" title="enigma0x3" htmlUrl="https://enigma0x3.net" xmlUrl="https://enigma0x3.net/feed/" />
 <outline type="rss" xmlUrl="http://feeds2.feedburner.com/BernardoDamele" title="Bernardo Dag" htmlUrl="http://bernardodamele.blogspot.com/" text="Bernardo Dag" />
 <outline title="GRIMM Blog" xmlUrl="https://blog.grimm-co.com/feeds/posts/default?alt=rss" text="GRIMM Blog" htmlUrl="http://blog.grimm-co.com" type="rss" />
-<outline title="Joe's Security Blog" htmlUrl="https://www.gironsec.com/blog" text="Joe's Security Blog" type="rss" xmlUrl="http://www.gironsec.com/blog/feed/" />
 <outline title="Evi1cg's blog" htmlUrl="/atom.xml" xmlUrl="https://evi1cg.me/atom.xml" type="rss" text="Evi1cg's blog" />
 <outline type="rss" title="RyotaK's Blog" htmlUrl="https://blog.ryotak.net/" xmlUrl="https://blog.ryotak.me/index.xml" text="RyotaK's Blog" />
 <outline text="Threat Research Blog" title="Threat Research Blog" htmlUrl="https://www.fireeye.com/blog/threat-research/_jcr_content.feed" type="rss" xmlUrl="http://www.fireeye.com/blog/feed" />
@@ -796,7 +789,6 @@
 <outline text="PICTUROKU" htmlUrl="http://picturoku.blogspot.com/" type="rss" xmlUrl="http://picturoku.blogspot.com/feeds/posts/default" title="PICTUROKU" />
 <outline type="rss" title="harmj0y" text="harmj0y" xmlUrl="https://blog.harmj0y.net/feed/" htmlUrl="https://blog.harmj0y.net/" />
 <outline type="rss" text="Security Sift" title="Security Sift" xmlUrl="https://www.securitysift.com/feed/" htmlUrl="https://www.securitysift.com" />
-<outline text="Sandfly Security Blog RSS Feed" htmlUrl="http://github.com/dylang/node-rss" xmlUrl="https://www.sandflysecurity.com/feed/" title="Sandfly Security Blog RSS Feed" type="rss" />
 <outline xmlUrl="https://1oecho.github.io/atom.xml" type="rss" title="1oecho.github.io" htmlUrl="https://1oecho.github.io" text="1oecho.github.io" />
 <outline htmlUrl="http://siliconblade.blogspot.com/" type="rss" title="What's in your silicon?" xmlUrl="http://siliconblade.blogspot.com/feeds/posts/default" text="What's in your silicon?" />
 <outline text="Dancho Danchev's Blog" xmlUrl="http://feeds.feedburner.com/DanchoDanchevOnSecurityAndNewMedia" type="rss" title="Dancho Danchev's Blog" htmlUrl="https://ddanchev.blogspot.com/" />
@@ -914,7 +906,6 @@
 <outline type="rss" title="AVL Team" xmlUrl="http://blog.avlsec.com/feed/" text="AVL Team" htmlUrl="http://blog.avlsec.com" />
 <outline htmlUrl="http://www.bugsafe.cn/" text="Poacher's Blog" title="Poacher's Blog" xmlUrl="http://www.bugsafe.cn/feed/" type="rss" />
 <outline htmlUrl="http://rootkiter.com" text="rootkiter" title="rootkiter" xmlUrl="http://rootkiter.com/atom.xml" type="rss" />
-<outline xmlUrl="http://blog.trustlook.com/feed/" htmlUrl="https://blog.trustlook.com/" text="Trustlook blog" type="rss" title="Trustlook blog" />
 <outline xmlUrl="http://pzhxbz.cn/?feed=rss2" text="pzhxbz的技术笔记本" type="rss" title="pzhxbz的技术笔记本" htmlUrl="http://pzhxbz.cn" />
 <outline type="rss" title="Hack The World" text="Hack The World" htmlUrl="https://jcjc-dev.com/atom.xml" xmlUrl="http://jcjc-dev.com/atom.xml" />
 <outline text="Malwarebytes" xmlUrl="http://blog.malwarebytes.org/feed/" type="rss" title="Malwarebytes" htmlUrl="https://www.malwarebytes.com/" />
@@ -943,9 +934,7 @@
 <outline htmlUrl="http://www.zer0mem.sk" title="@zer0mem" xmlUrl="http://www.zer0mem.sk/?feed=rss2" text="@zer0mem" type="rss" />
 <outline type="rss" xmlUrl="https://lightbulbone.com/index.xml" text="LightBulbOne" htmlUrl="https://www.lightbulbone.com/" title="LightBulbOne" />
 <outline type="rss" text="The Security Shoggoth" htmlUrl="http://secshoggoth.blogspot.com/" title="The Security Shoggoth" xmlUrl="http://feeds.feedburner.com/TheSecurityShoggoth" />
-<outline htmlUrl="http://theelectronjungle.com/" xmlUrl="http://theelectronjungle.com/feed.xml" text="The Electron Jungle • Reverse engineering, hacking, fuzzing, and more" title="The Electron Jungle • Reverse engineering, hacking, fuzzing, and more" type="rss" />
 <outline htmlUrl="https://www.kryptoslogic.com/blog/" title="Blogs on Kryptos Logic" type="rss" text="Blogs on Kryptos Logic" xmlUrl="https://www.kryptoslogic.com/blog/index.xml" />
-<outline text="blog.tetrane.com" xmlUrl="https://blog.tetrane.com/feed.xml" type="rss" htmlUrl="https://blog.tetrane.com" title="blog.tetrane.com" />
 <outline type="rss" xmlUrl="https://blog.csdn.net/whklhhhh/rss/list" title="whklhhhh的博客" htmlUrl="https://blog.csdn.net/whklhhhh" text="whklhhhh的博客" />
 </outline>
 <outline title="WebSecurity" text="WebSecurity">
@@ -960,7 +949,6 @@
 <outline title="Positive Technologies - learn and secure" type="rss" htmlUrl="http://blog.ptsecurity.com/" xmlUrl="http://blog.ptsecurity.com/feeds/posts/default" text="Positive Technologies - learn and secure" />
 <outline htmlUrl="https://blog.wanghw.cn" text="Whwlsfb's Tech Blog" type="rss" title="Whwlsfb's Tech Blog" xmlUrl="https://blog.wanghw.cn/feed" />
 <outline xmlUrl="https://tom0li.github.io/feed.xml" title="Tom0li" type="rss" text="Tom0li" htmlUrl="https://tom0li.github.io/" />
-<outline type="rss" text="梧桐雨blog" title="梧桐雨blog" htmlUrl="http://wutongyu.info" xmlUrl="http://wutongyu.info/feed/" />
 <outline type="rss" htmlUrl="http://blog.andlabs.org/" xmlUrl="http://blog.andlabs.org/feeds/posts/default?alt=rss" text="Attack and Defense Labs" title="Attack and Defense Labs" />
 <outline text="Sucuri Blog" type="rss" title="Sucuri Blog" xmlUrl="http://blog.sucuri.net/feed" htmlUrl="https://blog.sucuri.net/" />
 <outline type="rss" xmlUrl="https://www.zhaoj.in/feed" title="glzjin" text="glzjin" htmlUrl="https://www.zhaoj.in" />
@@ -1136,7 +1124,6 @@
 <outline htmlUrl="https://www.arneswinnen.net" type="rss" text="Arne Swinnen" title="Arne Swinnen" xmlUrl="http://www.arneswinnen.net/feed/" />
 <outline xmlUrl="http://feeds.feedburner.com/hahwul" type="rss" title="HAHWUL" htmlUrl="https://www.hahwul.com/" text="HAHWUL" />
 <outline htmlUrl="https://c0nradsc0rner.com" text="c0nradsc0rner" xmlUrl="https://c0nradsc0rner.wordpress.com/feed/" title="c0nradsc0rner" type="rss" />
-<outline xmlUrl="https://lab.wallarm.com/feed/" htmlUrl="https://lab.wallarm.com/" type="rss" text="Wallarm" title="Wallarm" />
 <outline text="Chybeta" title="Chybeta" type="rss" xmlUrl="http://chybeta.github.io/atom.xml" htmlUrl="/atom.xml" />
 <outline htmlUrl="http://0haxor.blogspot.com/" text="Z3r0 H4x0r" title="Z3r0 H4x0r" type="rss" xmlUrl="http://0haxor.blogspot.com/feeds/posts/default" />
 <outline type="rss" title="Dik1s' Blog~" text="Dik1s' Blog~" xmlUrl="http://idoge.cc/index.php/feed" htmlUrl="http://idoge.cc" />
@@ -1146,7 +1133,6 @@
 <outline htmlUrl="https://cyberwardog.blogspot.com/" title="Cyber Wardog Lab" type="rss" text="Cyber Wardog Lab" xmlUrl="https://cyberwardog.blogspot.com/feeds/posts/default" />
 <outline text="腾讯安全玄武实验室" xmlUrl="http://xlab.tencent.com/cn/feed/" htmlUrl="/cn/atom.xml" title="腾讯安全玄武实验室" type="rss" />
 <outline type="rss" title="风雪之隅" htmlUrl="https://www.laruence.com" xmlUrl="http://www.laruence.com/feed" text="风雪之隅" />
-<outline type="rss" text="DigiNinja" xmlUrl="https://digi.ninja/rss.xml" title="DigiNinja" htmlUrl="https://digi.ninja/rss.xml" />
 <outline title="Vickie Li’s Security Blog" type="rss" htmlUrl="https://vickieli.dev/" text="Vickie Li’s Security Blog" xmlUrl="https://vickieli.dev/feed.xml" />
 <outline title="Abdulrahman Al-Qabandi" type="rss" htmlUrl="https://leucosite.com/" text="Abdulrahman Al-Qabandi" xmlUrl="https://feed43.com/5364722478273212.xml" />
 <outline text="bishopfox.com" htmlUrl="https://bishopfox.com/" title="bishopfox.com" type="rss" xmlUrl="https://labs.bishopfox.com/tech-blog/rss.xml" />
@@ -1173,7 +1159,6 @@
 <outline htmlUrl="https://blog.xlab.app/atom.xml" title="明天的乌云" xmlUrl="https://blog.xlab.app/atom.xml" text="明天的乌云" type="rss" />
 <outline title="A developer's notes in the world of security research and bug bounty, by pmnh" htmlUrl="https://www.pmnh.site/" text="A developer's notes in the world of security research and bug bounty, by pmnh" type="rss" xmlUrl="https://h1pmnh.github.io/index.xml" />
 <outline title="Stories by Rodolfo Assis (Brute) on Medium" text="Stories by Rodolfo Assis (Brute) on Medium" type="rss" xmlUrl="https://medium.com/feed/@rodoassis" htmlUrl="https://medium.com/@rodoassis?source=rss-505eb7eb0765------2" />
-<outline text="darkless" xmlUrl="https://darkless.cn/atom.xml" type="rss" title="darkless" htmlUrl="https://darkless.cn/atom.xml" />
 <outline title="Dhole Moments" htmlUrl="https://soatok.blog" xmlUrl="https://soatok.blog/feed/" type="rss" text="Dhole Moments" />
 <outline title="JonLuca’s Blog" xmlUrl="https://blog.jonlu.ca/feed.xml" type="rss" htmlUrl="https://blog.jonlu.ca/" text="JonLuca’s Blog" />
 <outline type="rss" htmlUrl="https://darrenmartynie.wordpress.com" xmlUrl="https://darrenmartyn.ie/feed/" text="Darren Martyn" title="Darren Martyn" />
@@ -1193,7 +1178,6 @@
 <outline type="rss" title="梅子酒の笔记本" text="梅子酒の笔记本" xmlUrl="https://meizjm3i.github.io/atom.xml" htmlUrl="https://meizjm3i.github.io/atom.xml" />
 <outline type="rss" xmlUrl="https://www.leavesongs.com/feed/" htmlUrl="https://www.leavesongs.com" title="离别歌" text="离别歌" />
 <outline htmlUrl="https://5ec.top" text="QRZ 的果壳宇宙 ✨" xmlUrl="https://blog.qrzbing.cn/index.xml" title="QRZ 的果壳宇宙 ✨" type="rss" />
-<outline xmlUrl="http://codingo.io/feed.xml" text="Codingo" type="rss" htmlUrl="http://codingo.io/" title="Codingo" />
 <outline text="/XNL-н4cĸ3r-b.log" type="rss" xmlUrl="https://xnl-h4ck3r.uk/feed/" title="/XNL-н4cĸ3r-b.log" htmlUrl="https://xnl-h4ck3r.uk" />
 <outline title="EdOverflow | Web Developer, Security Researcher, and Author of security.txt on EdOverflow" text="EdOverflow | Web Developer, Security Researcher, and Author of security.txt on EdOverflow" type="rss" xmlUrl="https://edoverflow.com/index.xml" htmlUrl="https://edoverflow.com/" />
 <outline type="rss" xmlUrl="https://hexlab.xyz/feed.xml" title="hexlab Feed" htmlUrl="https://hexlab.xyz" text="hexlab Feed" />
@@ -1204,7 +1188,6 @@
 <outline type="rss" htmlUrl="https://xmao.me/" text="XMAO's Blog" xmlUrl="https://xmao.me/feed/" title="XMAO's Blog" />
 <outline title="半块西瓜皮" text="半块西瓜皮" type="rss" htmlUrl="https://guage.cool/atom.xml" xmlUrl="https://guage.cool/atom.xml" />
 <outline title="VAADATA – Ethical Hacking Services" htmlUrl="https://www.vaadata.com/blog" type="rss" text="VAADATA – Ethical Hacking Services" xmlUrl="https://www.vaadata.com/blog/feed/" />
-<outline htmlUrl="https://payatu.com" xmlUrl="https://payatu.com/wp-json/wp/v2/tags/61" type="rss" title="payatu.com" text="payatu.com" />
 <outline type="rss" title="AabyssZG's Blog - 苛刻条件下:C2上传执行骚姿势 的评论" text="AabyssZG's Blog - 苛刻条件下:C2上传执行骚姿势 的评论" htmlUrl="https://blog.zgsec.cn/index.php/archives/158/" xmlUrl="https://blog.zgsec.cn/feed/" />
 <outline xmlUrl="https://claroty.com/team82/disclosure-dashboard/feed/atom" text="Team82 Disclosure Dashboard" htmlUrl="https://claroty.com" title="Team82 Disclosure Dashboard" type="rss" />
 <outline title="CodeWatch" text="CodeWatch" xmlUrl="https://codewatch.org/feed/" type="rss" htmlUrl="https://codewatch.org" />
@@ -1269,7 +1252,6 @@
       <outline text="Swing'Blog 有恨无人省" title="Swing'Blog 有恨无人省" type="rss" xmlUrl="https://bestwing.me/atom.xml" htmlUrl="https://bestwing.me" />
       <outline text="Poacher's Blog" title="Poacher's Blog" type="rss" xmlUrl="http://www.bugsafe.cn/feed" htmlUrl="http://www.bugsafe.cn" />
       <outline text="Trustlook" title="Trustlook" type="rss" xmlUrl="https://blog.trustlook.com/rss" htmlUrl="https://blog.trustlook.com" />
-      <outline text="梧桐雨blog" title="梧桐雨blog" type="rss" xmlUrl="http://wutongyu.info/feed" htmlUrl="http://wutongyu.info" />
       <outline text="黑海洋" title="黑海洋" type="rss" xmlUrl="https://blog.upx8.com/feed" htmlUrl="https://blog.upx8.com" />
       <outline text="Posts on 青鸟的博客" title="Posts on 青鸟的博客" type="rss" xmlUrl="https://blue-bird1.github.io/posts/index.xml" htmlUrl="https://blue-bird1.github.io/posts" />
       <outline text="Holmesian Blog" title="Holmesian Blog" type="rss" xmlUrl="https://holmesian.org/feed" htmlUrl="https://holmesian.org" />
