@@ -451,6 +451,7 @@
       <outline title="Intezer Research" text="Intezer Research" type="rss" xmlUrl="https://research.intezer.com/blog/index.xml" htmlUrl="https://research.intezer.com/blog/" />
     <outline type="rss" title="AI Snake Oil" text="AI Snake Oil" htmlUrl="https://aisnakeoil.substack.com/" xmlUrl="https://aisnakeoil.substack.com/feed" />
       <outline type="rss" title="Chain Of Thought" text="Chain Of Thought" htmlUrl="https://vrungta.substack.com" xmlUrl="https://vrungta.substack.com/feed" />
+      <outline title="Vulnerabilities known to be exploited, and the week's new CVE records" text="Vulnerabilities known to be exploited, and the week's new CVE records" type="rss" xmlUrl="https://referencesource.org/news/vulnerabilities.xml" htmlUrl="https://referencesource.org/news/" />
     </outline>
 <outline text="MobileSecurity" title="MobileSecurity">
 <outline type="rss" text="SpyLogic.net" xmlUrl="http://feeds.feedburner.com/spylogic" htmlUrl="https://www.spylogic.net" title="SpyLogic.net" />
