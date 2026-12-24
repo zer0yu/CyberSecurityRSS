@@ -50,6 +50,7 @@
     </outline>
 <outline title="MachineLearning" text="MachineLearning">
 <outline title="世事难料，保持低调" type="rss" htmlUrl="https://blog.csdn.net/ariesjzj" xmlUrl="http://blog.csdn.net/ariesjzj/rss/list" text="世事难料，保持低调" />
+      <outline title="Lynx Tech Blog (AI &amp; Security)" text="Lynx Tech Blog (AI &amp; Security)" type="rss" xmlUrl="https://blog.lynxflow.co/en/index.xml" htmlUrl="https://blog.lynxflow.co/en/" />
 </outline>
 <outline title="Misc" text="Misc">
 <outline htmlUrl="https://cybersecurity.acidripp.com/en/news/" xmlUrl="https://cybersecurity.acidripp.com/en/news/feed.xml" type="rss" text="acidripp.com cybersecurity news" title="acidripp.com cybersecurity news" />

@@ -510,6 +510,7 @@
       <outline type="rss" title="lcamtuf (Michal Zalewski)" text="lcamtuf (Michal Zalewski)" htmlUrl="https://lcamtuf.substack.com/" xmlUrl="https://lcamtuf.substack.com/feed" />
       <outline type="rss" title="Dynomight" text="Dynomight" htmlUrl="https://dynomight.net/" xmlUrl="https://dynomight.net/feed.xml" />
       <outline type="rss" title="Chain Of Thought" text="Chain Of Thought" htmlUrl="https://vrungta.substack.com" xmlUrl="https://vrungta.substack.com/feed" />
+      <outline title="Lynx Tech Blog (AI &amp; Security)" text="Lynx Tech Blog (AI &amp; Security)" type="rss" xmlUrl="https://blog.lynxflow.co/en/index.xml" htmlUrl="https://blog.lynxflow.co/en/" />
     </outline>
   </body>
 </opml>
