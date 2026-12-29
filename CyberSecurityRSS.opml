@@ -963,6 +963,7 @@
 <outline htmlUrl="http://www.codersec.net/" title="bsmali4的小窝" text="bsmali4的小窝" xmlUrl="http://www.codersec.net/feed.xml" type="rss" />
 <outline title="Robin Verton" text="Robin Verton" type="rss" htmlUrl="https://robinverton.de/" xmlUrl="https://robinverton.de/index.xml" />
 <outline xmlUrl="https://portswigger.net/research/rss" htmlUrl="https://portswigger.net/research" title="PortSwigger Research" text="PortSwigger Research" type="rss" />
+<outline title="Voke Cyber Security Research" text="Voke Cyber Security Research" type="rss" xmlUrl="https://vokecyber.com/research/feed" htmlUrl="https://vokecyber.com/research" />
 <outline title="Nearg1e" type="rss" xmlUrl="http://blog.neargle.com/atom.xml" htmlUrl="/atom.xml" text="Nearg1e" />
 <outline title="高林の雑記ブログ" htmlUrl="https://kakyouim.hatenablog.com/" type="rss" text="高林の雑記ブログ" xmlUrl="https://kakyouim.hatenablog.com/feed" />
 <outline type="rss" text="wonderkun's | blog" xmlUrl="https://wonderkun.cc/atom.xml" title="wonderkun's | blog" htmlUrl="/atom.xml" />
