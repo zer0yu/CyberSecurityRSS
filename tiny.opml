@@ -340,6 +340,7 @@
       <outline title="Zero Hunt Research" text="Zero Hunt Research" type="rss" xmlUrl="https://zerohunt.ai/feed.xml" htmlUrl="https://zerohunt.ai/blog/" />
       <outline title="Intezer Research" text="Intezer Research" type="rss" xmlUrl="https://research.intezer.com/blog/index.xml" htmlUrl="https://research.intezer.com/blog/" />
       <outline title="Vulnerabilities known to be exploited, and the week's new CVE records" text="Vulnerabilities known to be exploited, and the week's new CVE records" type="rss" xmlUrl="https://referencesource.org/news/vulnerabilities.xml" htmlUrl="https://referencesource.org/news/" />
+      <outline title="Security support ending soon: software releases and network appliances" text="Security support ending soon: software releases and network appliances" type="rss" xmlUrl="https://referencesource.org/news/security-support-ending.xml" htmlUrl="https://referencesource.org/reports/end-of-support/" />
     </outline>
     <outline text="WebSecurity" title="WebSecurity">
       <outline xmlUrl="https://portswigger.net/research/rss" text="PortSwigger Research" type="rss" title="PortSwigger Research" htmlUrl="https://portswigger.net/research" />
